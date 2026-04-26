@@ -1,0 +1,126 @@
+MEDIUM ARTICLE — READY TO COPY & PASTE
+=======================================
+Title: Understanding Color Models: RGB, CMYK, and HSV Explained
+Subtitle: A clear, practical guide to how color works in digital screens, print, and design tools
+Tags: Design, Technology, Multimedia, Web Development, Color Theory
+=======================================
+
+
+# Understanding Color Models: RGB, CMYK, and HSV Explained
+
+Color is everywhere — on your phone screen, in printed flyers, inside design software. But here's something most people don't think about: the way a screen produces red is fundamentally different from the way a printer does. That difference comes down to *color models* — the mathematical systems we use to define and communicate color.
+
+In this article, I'll walk you through the three most important color models: **RGB**, **CMYK**, and **HSV**. By the end, you'll understand how each one works, why it exists, and when to use it.
+
+---
+
+## 1. RGB — The Language of Light
+
+**What it is:** RGB stands for Red, Green, Blue. It is an *additive* color model, meaning it works by adding light together.
+
+**How it works:** Imagine a dark room with three spotlights — one red, one green, one blue. When all three shine at full brightness on the same spot, you get white light. When all three are off, you get pure black. By mixing different intensities of these three lights, you can produce millions of colors.
+
+Each channel — Red, Green, and Blue — holds a value from **0 to 255**:
+
+- `rgb(255, 0, 0)` → Pure Red
+- `rgb(0, 255, 0)` → Pure Green
+- `rgb(0, 0, 255)` → Pure Blue
+- `rgb(255, 255, 0)` → Yellow (Red + Green)
+- `rgb(255, 255, 255)` → White
+- `rgb(0, 0, 0)` → Black
+
+**Where it's used:** Every digital display — computer monitors, phone screens, TVs, LED billboards — uses RGB. When you write CSS colors, design for the web, edit photos in Photoshop, or build a UI, you're working in RGB.
+
+**Key insight:** RGB is *additive*. You start with darkness and add light to create color.
+
+---
+
+## 2. CMYK — The Language of Ink
+
+**What it is:** CMYK stands for Cyan, Magenta, Yellow, and Key (Black). It is a *subtractive* color model, and it's how color printing works.
+
+**How it works:** Printed color is the opposite of screen color. A white piece of paper reflects all light. When you apply ink, the ink *absorbs* (subtracts) certain wavelengths of light and lets others reflect back to your eye.
+
+- Cyan ink absorbs red light, reflecting blue and green.
+- Magenta ink absorbs green light, reflecting red and blue.
+- Yellow ink absorbs blue light, reflecting red and green.
+
+By layering these three inks, you can theoretically produce any color. In practice, mixing all three gives a muddy dark brown, so **black ink (K)** is added separately — hence CMYK.
+
+Each channel in CMYK is expressed as a **percentage** (0%–100%):
+
+- `C:0, M:100, Y:100, K:0` → Red
+- `C:100, M:0, Y:100, K:0` → Green
+- `C:0, M:0, Y:0, K:100` → Black
+
+**Where it's used:** Brochures, magazines, business cards, posters, packaging — anything that goes to a physical printer. Professional designers always switch to CMYK before sending files to print.
+
+**Key insight:** CMYK is *subtractive*. You start with white paper and subtract light by adding ink.
+
+> **Common mistake:** Designing in RGB and sending to a printer without converting to CMYK. Colors that look vibrant on screen can appear dull in print because printers cannot reproduce the full RGB color range.
+
+---
+
+## 3. HSV — The Language of Human Intuition
+
+**What it is:** HSV stands for Hue, Saturation, and Value. Unlike RGB and CMYK, which are device-centric, HSV is designed around *how humans perceive and think about color*.
+
+**The three components:**
+
+**Hue** — The pure color itself. Measured in degrees (0°–360°), it represents position on the color wheel:
+- 0° = Red
+- 120° = Green
+- 240° = Blue
+- 60° = Yellow, 180° = Cyan, 300° = Magenta
+
+**Saturation** — How vivid or "pure" the color is. 0% = grey, 100% = full vivid color. A sunset orange with low saturation becomes a washed-out beige.
+
+**Value** — How bright or dark the color is. 0% = black (no light), 100% = full brightness.
+
+**Example:**
+- `H:0°, S:100%, V:100%` → Vivid Red
+- `H:0°, S:50%, V:100%` → Soft Pink (desaturated red)
+- `H:0°, S:100%, V:50%` → Dark Red (dimmed red)
+- `H:240°, S:80%, V:90%` → Rich Blue
+
+**Where it's used:** HSV is the model behind color pickers in design software like Photoshop, Figma, and GIMP. When you drag the saturation slider or adjust the brightness, you're working in HSV. It's also used in image processing algorithms and in CSS's `hsl()` function (which is closely related).
+
+**Key insight:** HSV maps naturally to how we *describe* color in everyday language — "make it more vivid," "make it darker," "shift it towards blue."
+
+---
+
+## Side-by-Side Comparison
+
+| Property | RGB | CMYK | HSV |
+|---|---|---|---|
+| Type | Additive | Subtractive | Perceptual |
+| Medium | Screens / Light | Ink / Print | Design tools |
+| Components | Red, Green, Blue | Cyan, Magenta, Yellow, Black | Hue, Saturation, Value |
+| Range | 0–255 per channel | 0–100% per channel | 0–360° / 0–100% / 0–100% |
+| White | All channels at max | All channels at 0% | V=100%, S=0% |
+| Black | All channels at 0 | K=100% | V=0% |
+
+---
+
+## Why Does This Matter?
+
+If you're building a website, use **RGB** (or hex codes, which are just RGB in hexadecimal).
+
+If you're designing for print — a poster, a flyer, a business card — work in **CMYK** from the start. Converting at the end causes color shifts.
+
+If you need to adjust colors intuitively — make something "brighter" or "more saturated" — switch to **HSV**. Most design tools expose this through their color picker.
+
+Understanding these three models doesn't just make you a better designer or developer — it gives you a mental model for *why* colors sometimes look different on screen than in print, and how to control color with precision.
+
+---
+
+## Conclusion
+
+Color models are the invisible grammar of visual design. RGB speaks in light, CMYK speaks in ink, and HSV speaks in human perception. Each has its place, and knowing when to use which is a skill that separates someone who works with color from someone who *understands* it.
+
+Next time you open a color picker or send a file to print, you'll know exactly what's happening under the hood.
+
+---
+
+*Written by Tharaka Gihan — IT Undergraduate, University of Moratuwa (B25 FIT)*
+*Published for IN1601 Multimedia Technologies and Web Design*

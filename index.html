@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tharaka Gihan — IT Undergraduate | Developer & Designer" />
+  <title>Tharaka Gihan — Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== NAV ========== -->
+  <nav>
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" data-page="home" onclick="event.preventDefault(); document.querySelector('[data-page=home]').click()">TG</a>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#home"    data-page="home"    class="active">Home</a></li>
+        <li><a href="#blog"    data-page="blog">Blog</a></li>
+        <li><a href="#contact" data-page="contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========================================================
+       PAGE: HOME
+       ======================================================== -->
+  <div class="page active" id="home">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-inner">
+          <div>
+            <div class="hero-eyebrow">IT Undergraduate · University of Moratuwa</div>
+            <h1>Tharaka<br>Gihan</h1>
+            <p class="hero-subtitle">
+              Building things at the intersection of hardware, software, and creative engineering.
+              Passionate about turning ideas into real, working solutions.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-primary" data-nav="contact">Get in Touch →</a>
+              <a href="#blog"    class="btn btn-outline"  data-nav="blog">Read My Blog</a>
+            </div>
+          </div>
+          <div class="hero-avatar" aria-hidden="true">TG</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills-section">
+      <div class="container">
+        <p class="section-label">What I work with</p>
+        <div class="skills-grid">
+
+          <div class="skill-card">
+            <div class="skill-icon">💻</div>
+            <h3>Web Development</h3>
+            <p>HTML5, CSS3, JavaScript — building responsive, accessible interfaces from the ground up.</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">🔌</div>
+            <h3>Embedded Systems</h3>
+            <p>Arduino, ESP32 microcontroller programming, sensor integration, and hardware prototyping.</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">🗄️</div>
+            <h3>Backend & Databases</h3>
+            <p>Python, Node.js, MySQL — designing data-driven applications and REST APIs.</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">🤖</div>
+            <h3>AI & Robotics</h3>
+            <p>Machine learning integration, computer vision, and autonomous robotic systems development.</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">🎨</div>
+            <h3>Multimedia & Design</h3>
+            <p>UI/UX principles, color theory, media encoding — applying design thinking to technical projects.</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">🛠️</div>
+            <h3>Tools & Workflow</h3>
+            <p>Git, GitHub, VS Code, Blender, Figma — professional development workflows and collaboration.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section>
+      <div class="container">
+        <div class="about-strip">
+          <div>
+            <h2>About Me</h2>
+            <div class="divider"></div>
+            <p>
+              I'm a first-year IT undergraduate at the University of Moratuwa's Faculty of Information Technology,
+              part of the B25 FIT batch. My studies span web technologies, digital systems, multimedia, and software engineering.
+            </p>
+            <p>
+              Beyond coursework, I'm passionate about hardware projects — I've built systems ranging from
+              automated clotheslines to robotic arms with gesture recognition. I love the challenge of making
+              physical things interact intelligently with the digital world.
+            </p>
+            <p>
+              I also freelance on platforms like Sprout Gigs and enjoy contributing to open-source projects
+              in my spare time.
+            </p>
+          </div>
+          <div class="stat-list">
+            <div class="stat-item">
+              <div class="stat-num">BSc</div>
+              <div class="stat-desc">Information Technology (Hons)<br>University of Moratuwa</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">5+</div>
+              <div class="stat-desc">Hardware & software projects completed<br>across multiple domains</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">LK</div>
+              <div class="stat-desc">Based in Sri Lanka<br>Open to remote collaboration</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /home -->
+
+
+  <!-- ========================================================
+       PAGE: BLOG
+       ======================================================== -->
+  <div class="page" id="blog">
+
+    <section class="blog-hero">
+      <div class="container">
+        <h1>Blog</h1>
+        <div class="divider"></div>
+        <p>Thoughts on technology, design, and things I'm learning along the way.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="blog-grid">
+
+        <!-- FEATURED — Medium article -->
+        <div class="blog-card" style="grid-column: 1 / -1; display: grid; grid-template-columns: 200px 1fr; grid-template-rows: auto;">
+          <div class="blog-card-img" style="height: auto; min-height: 180px; border-radius: 10px 0 0 10px;">🎨</div>
+          <div class="blog-card-body">
+            <span class="tag">Featured · Multimedia</span>
+            <h3 style="font-size:1.3rem; margin-top: 8px;">Understanding Color Models: RGB, CMYK & HSV Explained</h3>
+            <p>
+              A deep dive into how digital and print color systems work — from the additive light magic of RGB
+              to the subtractive ink logic of CMYK, and the human-friendly intuition behind HSV. Essential reading
+              for anyone working in web design, photography, or print media.
+            </p>
+            <div class="blog-meta">
+              <span>📅 April 2026 · 6 min read</span>
+              <a href="https://medium.com/@tharakagihan2005/understanding-color-models-rgb-cmyk-and-hsv-explained-019192ef9774" target="_blank" rel="noopener" class="read-link">
+                Read on Medium →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="blog-card">
+          <div class="blog-card-img">🔌</div>
+          <div class="blog-card-body">
+            <span class="tag">Hardware</span>
+            <h3>Building an Automated Clothesline with Arduino</h3>
+            <p>How we designed a rain-sensing, motor-driven clothesline controller for our Level 01 university project.</p>
+            <div class="blog-meta">
+              <span>Coming soon</span>
+              <span class="read-link" style="color: var(--text-muted); cursor: default;">Draft ✏️</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="blog-card">
+          <div class="blog-card-img">🤖</div>
+          <div class="blog-card-body">
+            <span class="tag">AI · Robotics</span>
+            <h3>Computer Vision on a Microcontroller — Is It Possible?</h3>
+            <p>Exploring TensorFlow Lite Micro on the ESP32-CAM for real-time waste detection in embedded systems.</p>
+            <div class="blog-meta">
+              <span>Coming soon</span>
+              <span class="read-link" style="color: var(--text-muted); cursor: default;">Draft ✏️</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div><!-- /blog -->
+
+
+  <!-- ========================================================
+       PAGE: CONTACT
+       ======================================================== -->
+  <div class="page" id="contact">
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- Info -->
+        <div class="contact-info">
+          <h1>Let's Talk</h1>
+          <div class="divider"></div>
+          <p>
+            Whether you have a project idea, collaboration in mind, or just want to connect —
+            I'd love to hear from you. Fill in the form and I'll get back to you soon.
+          </p>
+
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div>
+              <strong>Email</strong>
+              <span>tharaka.gihan@example.com</span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Location</strong>
+              <span>Sri Lanka</span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">🐙</div>
+            <div>
+              <strong>GitHub</strong>
+              <span>github.com/tharaka-gihan</span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">💼</div>
+            <div>
+              <strong>Freelance</strong>
+              <span>Available on Sprout Gigs</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form">
+          <form id="contact-form" novalidate>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Your name" autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="your@email.com" autocomplete="email" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="What's this about?" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" placeholder="Tell me more…"></textarea>
+            </div>
+
+            <button type="submit" id="submit-btn" class="btn btn-primary" style="width:100%; justify-content:center;">
+              Send Message
+            </button>
+
+          </form>
+
+          <!-- Success state -->
+          <div id="form-success" class="form-success">
+            <div class="success-icon">✓</div>
+            <h3>Message Sent!</h3>
+            <p>Thanks for reaching out. I'll get back to you as soon as possible.</p>
+            <br>
+            <button id="reset-btn" class="btn btn-outline">Send Another Message</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div><!-- /contact -->
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-inner">
+      <p>© 2026 Tharaka Gihan. Built with HTML, CSS & JavaScript.</p>
+      <div class="footer-links">
+        <a href="#home" data-nav="home">Home</a>
+        <a href="#blog" data-nav="blog">Blog</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
